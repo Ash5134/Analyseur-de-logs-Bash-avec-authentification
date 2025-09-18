@@ -52,7 +52,7 @@ chmod +x analyseur_de_logs_avec_authentification_Bash.sh
 ## Utilisation
 
 ```bash
-./script.sh
+./analyseur_de_logs_avec_authentification_Bash.sh
 ```
 
 ### Exemple d’interaction :
