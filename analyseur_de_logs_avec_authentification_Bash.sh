@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 #script
 
@@ -159,5 +158,6 @@ analyser_log() {
 # analyser_log "/var/log/auth.log" "failed" "y"
 
 echo "Analyse terminée. Rapport disponible dans rapport_analyse.txt"
+
 
 
