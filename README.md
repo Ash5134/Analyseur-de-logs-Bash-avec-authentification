@@ -43,8 +43,8 @@ Ce script Bash interactif permet d’analyser les fichiers de logs au choix ( ou
 
 ```bash
 git clone https://github.com/Ash5134/Analyseur-de-logs-Bash-avec-authentification.git
-cd analyse-logs
-chmod +x script.sh
+cd Analyseur-de-logs-Bash-avec-authentification
+chmod +x analyseur_de_logs_avec_authentification_Bash.sh
 ````
 
 ---
